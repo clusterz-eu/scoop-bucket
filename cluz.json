@@ -1,0 +1,22 @@
+{
+    "version": "2026.12.02.4",
+    "architecture": {
+        "64bit": {
+            "url": "https://packages.clusterz.eu/cluz/2026.12.02.4/cluz_2026.12.02.4_windows_amd64.zip",
+            "bin": [
+                "cluz.exe"
+            ],
+            "hash": "f756b563a8df1b9a6cfedffd17487e99cffa029c4a5574e81d411627188a7bc5"
+        },
+        "arm64": {
+            "url": "https://packages.clusterz.eu/cluz/2026.12.02.4/cluz_2026.12.02.4_windows_arm64.zip",
+            "bin": [
+                "cluz.exe"
+            ],
+            "hash": "6cd2c269c3f2b28d12ee4d82df66912627c7f6c72d136d1204472f3552be6847"
+        }
+    },
+    "homepage": "https://clusterz.eu",
+    "license": "Proprietary",
+    "description": "Deploy and manage apps on Clusterz from a terminal."
+}
