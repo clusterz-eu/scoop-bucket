@@ -1,19 +1,19 @@
 {
-    "version": "2026.12.06.15",
+    "version": "2026.12.08.3",
     "architecture": {
         "64bit": {
-            "url": "https://packages.clusterz.eu/cluz/2026.12.06.15/cluz_2026.12.06.15_windows_amd64.zip",
+            "url": "https://packages.clusterz.eu/cluz/2026.12.08.3/cluz_2026.12.08.3_windows_amd64.zip",
             "bin": [
                 "cluz.exe"
             ],
-            "hash": "e494da0fdc86986e0d7769d42b291801c8b55eca581005028371e55704b7579c"
+            "hash": "0880cfca6da1179db8ff6019724795997a2103925602f8677c35cf2888f3e67b"
         },
         "arm64": {
-            "url": "https://packages.clusterz.eu/cluz/2026.12.06.15/cluz_2026.12.06.15_windows_arm64.zip",
+            "url": "https://packages.clusterz.eu/cluz/2026.12.08.3/cluz_2026.12.08.3_windows_arm64.zip",
             "bin": [
                 "cluz.exe"
             ],
-            "hash": "07a781086b04f0b4066514630f8ce753d1295bf2e1479aab051cda746bb34920"
+            "hash": "49e78ec0237020f0bd607ae6af342475fd021aca2816b96bb7b262c683316f64"
         }
     },
     "homepage": "https://clusterz.eu",
